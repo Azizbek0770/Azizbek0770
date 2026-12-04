@@ -4,12 +4,11 @@
 <img
   src="https://drive.google.com/thumbnail?id=1lfLdLcfWGlKRZQJxcsR4mhAzPRIjK4E6&sz=w500"
   width="180"
+  border-radius: 50%
   alt="Azizbek Baxtiyorov"
 />
 
 # Azizbek Baxtiyorov
-
-### Full-Stack Developer | Applied AI & Automation | BSc Computer Science
 
 ### Full-Stack Developer | Applied AI & Automation | BSc Computer Science
 
