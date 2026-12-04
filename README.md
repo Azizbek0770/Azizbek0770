@@ -1,18 +1,19 @@
 
 <div align="center">
 
-<img
-  src="https://drive.google.com/thumbnail?id=1lfLdLcfWGlKRZQJxcsR4mhAzPRIjK4E6&sz=w500"
-  width="180"
-  border-radius: 50%
-  alt="Azizbek Baxtiyorov"
-/>
+  <img
+    src="https://drive.google.com/thumbnail?id=1lfLdLcfWGlKRZQJxcsR4mhAzPRIjK4E6&amp;sz=w500"
+    width="180"
+    alt="Azizbek Baxtiyorov"
+  />
 
-# Azizbek Baxtiyorov
+  <h1>Azizbek Baxtiyorov</h1>
 
-### Full-Stack Developer | Applied AI & Automation | BSc Computer Science
+  <h3>Full-Stack Developer | Applied AI & Automation | BSc Computer Science</h3>
 
-Building intelligent software that solves real-world business problems.
+  <p>Building intelligent software that solves real-world business problems.</p>
+
+</div>
 
 ![Location](https://img.shields.io/badge/Riga%2C_Latvia-334155?style=flat-square&logo=googlemaps&logoColor=white)
 ![Education](https://img.shields.io/badge/Computer_Science-334155?style=flat-square&logo=academia&logoColor=white)
