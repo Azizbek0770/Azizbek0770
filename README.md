@@ -229,7 +229,11 @@ Development of WARETRACE, an industrial technology prototype exploring digital t
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Azizbek0770&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity" />
+  <img
+    width="95%"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Azizbek0770&theme=github-compact&hide_border=true&area=true"
+    alt="GitHub contribution activity"
+  />
 
 </div>
 
