@@ -84,7 +84,7 @@ A multilingual RAG platform built for the **NBU RAG Challenge at UzHack 2026**, 
 ![FastAPI](https://img.shields.io/badge/FastAPI-334155?style=flat-square&logo=fastapi&logoColor=00D1B2)
 ![React](https://img.shields.io/badge/React-334155?style=flat-square&logo=react&logoColor=61DAFB)
 ![FAISS](https://img.shields.io/badge/FAISS-334155?style=flat-square)
-![LangChain](https://img.shields.io/badge/LangChain-334155?style=flat-square&logo=langchain&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-334155?style=flat-square&logo=pandas&logoColor=white)
 
 [**View Repository →**](https://github.com/Azizbek0770/UzHack-Hackaton)
 
@@ -145,11 +145,11 @@ A lightweight business management app for freelancers, consultants, and independ
 flowchart LR
     A[PDF / Excel / JSON] --> B[Parse & Chunk]
     B --> C[(FAISS Vector Index)]
-    B --> D[(Keyword Index)]
-    Q[User Question<br/>UZ / RU] --> E{Hybrid Retrieval}
+    B --> D[(BM25 Keyword Index)]
+    Q[User Question<br/>UZ / RU / EN] --> E{Hybrid Retrieval}
     C --> E
     D --> E
-    E --> F[LLM via LangChain]
+    E --> F[Table QA / LLM<br/>OpenAI / Anthropic / Ollama]
     F --> G[Answer + Sources]
 ```
 
