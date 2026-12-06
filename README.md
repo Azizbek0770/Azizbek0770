@@ -1,25 +1,25 @@
-
+<!-- ═══════════════ HEADER ═══════════════ -->
 <div align="center">
 
-  <img
-    src="https://drive.google.com/thumbnail?id=1lfLdLcfWGlKRZQJxcsR4mhAzPRIjK4E6&amp;sz=w500"
-    width="180"
-    alt="Azizbek Baxtiyorov"
-  />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:334155&height=200&section=header&text=Azizbek%20Baxtiyorov&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Applied%20AI%20%26%20Automation&descAlignY=60&descSize=16" alt="Azizbek Baxtiyorov banner" width="100%" />
 
-  <h1>Azizbek Baxtiyorov</h1>
+<a href="https://github.com/Azizbek0770">
+  <img src="https://github.com/Azizbek0770.png?size=200" width="130" alt="Azizbek Baxtiyorov" style="border-radius:50%;" />
+</a>
 
-  <h3>Full-Stack Developer | Applied AI & Automation | BSc Computer Science</h3>
+<a href="https://github.com/Azizbek0770">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1400&color=38BDF8&center=true&vCenter=true&width=720&height=40&lines=Building+intelligent+software+for+real+business+problems;RAG+%26+LLM+applications+with+grounded+answers;Full-stack+systems+with+real-time+features;BSc+Computer+Science+%40+TSI%2C+Riga" alt="Typing animation" />
+</a>
 
-  <p>Building intelligent software that solves real-world business problems.</p>
+<br/>
 
-</div>
+![Location](https://img.shields.io/badge/Riga%2C_Latvia-334155?style=for-the-badge&logo=googlemaps&logoColor=white)
+![Education](https://img.shields.io/badge/BSc_Computer_Science-334155?style=for-the-badge&logo=academia&logoColor=white)
+![Availability](https://img.shields.io/badge/Open_to_Work-15803D?style=for-the-badge)
 
-![Location](https://img.shields.io/badge/Riga%2C_Latvia-334155?style=flat-square&logo=googlemaps&logoColor=white)
-![Education](https://img.shields.io/badge/Computer_Science-334155?style=flat-square&logo=academia&logoColor=white)
-![Availability](https://img.shields.io/badge/Open_to_Work-15803D?style=flat-square)
+<br/>
 
-[Explore My Projects](#featured-projects) · [Technical Skills](#technical-skills) · [Contact](#lets-connect)
+**[Projects](#featured-projects)** &nbsp;·&nbsp; **[Tech Stack](#tech-stack)** &nbsp;·&nbsp; **[Education](#education)** &nbsp;·&nbsp; **[Contact](#lets-connect)**
 
 </div>
 
@@ -27,157 +27,224 @@
 
 ## About Me
 
-I am a Computer Science student at the Transport and Telecommunication Institute (TSI) in Riga, Latvia, with hands-on experience in full-stack development, AI-powered applications, and business process automation.
+I'm a Computer Science student at the **Transport and Telecommunication Institute (TSI)** in Riga, building full-stack products, AI-powered applications, and business automation systems.
 
-My interests lie at the intersection of software engineering, artificial intelligence, and practical business solutions. I enjoy transforming complex requirements into maintainable, functional applications.
+I like turning messy, real-world requirements into software that is **clear, maintainable, and useful**. My work sits where software engineering, applied AI, and practical business needs meet.
 
-- Developing full-stack applications and intelligent automation systems.
-- Exploring Retrieval-Augmented Generation (RAG) and LLM integration.
-- Working with REST APIs, relational databases, and real-time systems.
-- Strengthening my foundations in algorithms, computer architecture, and software design.
-- Open to junior developer positions, internships, and collaborative engineering projects.
+```yaml
+focus:       Full-stack development · Applied AI · Automation
+exploring:   Retrieval-Augmented Generation (RAG), LLM integration
+working_with: REST APIs, relational databases, real-time systems
+strengthening: Algorithms, computer architecture, software design
+looking_for: Junior developer roles · Internships · Collaborative projects
+```
 
 ---
 
 ## Featured Projects
 
-### 01. WARETRACE — Industrial Warehouse Intelligence
+<table>
+<tr>
+<td width="50%" valign="top">
 
-A full-stack industrial warehouse intelligence prototype combining inventory management, 3D visualization, simulated autonomous robot operations, and AI-assisted knowledge retrieval.
+### WARETRACE
+**Industrial Warehouse Intelligence**
 
-**Technical highlights:**
-- Interactive 3D warehouse digital twin.
-- Real-time communication through WebSockets.
-- Simulated AMR mission control.
-- Grounded RAG for operational knowledge retrieval.
-- Domain and backend integration testing.
+A full-stack prototype that combines inventory management, a 3D digital twin, simulated autonomous robot (AMR) operations, and AI-assisted knowledge retrieval.
 
-**Stack:** React · TypeScript · Three.js · Django · PostgreSQL · WebSockets
-
-[Explore Repository →](https://github.com/Azizbek0770/WareTracePrototype)
-
----
-
-### 02. FinRAG — Financial Document Intelligence
-
-A multilingual Retrieval-Augmented Generation platform developed for the NBU RAG Challenge at UzHack 2026.
-
-**Technical highlights:**
-- Financial document ingestion and parsing.
-- Hybrid semantic and keyword-based retrieval.
-- PDF, Excel, and JSON processing.
-- Source-backed financial question answering.
-- Uzbek and Russian language support.
-
-**Stack:** Python · FastAPI · React · TypeScript · FAISS · LangChain
-
-[Explore Repository →](https://github.com/Azizbek0770/UzHack-Hackaton)
-
----
-
-### 03. Ikrom Restaurant — Food Ordering & Delivery Platform
-
-A multi-role restaurant management ecosystem integrating Telegram Mini Apps, delivery operations, payment processing, and administrative tools.
-
-**Technical highlights:**
-- Customer and delivery partner applications.
-- Role-based authentication and authorization.
-- Administrative dashboard and order management.
-- Real-time order updates.
-- Payment gateway integration and development simulation.
-
-**Stack:** React · Node.js · Express · PostgreSQL · Sequelize · Socket.IO · Docker
-
-[Explore Repository →](https://github.com/Azizbek0770/Ikrom-Restaurant)
-
----
-
-### 04. ProfessionalCRM — Client Relationship Management
-
-A business management application designed for freelancers, consultants, and independent professionals.
-
-**Technical highlights:**
-- Contact and client management.
-- Visual sales pipeline.
-- Follow-up scheduling.
-- Analytics dashboard.
-- Responsive user interface.
-
-**Stack:** React · TypeScript · Express.js
-
-[Explore Repository →](https://github.com/Azizbek0770/ProfessionalCRM)
-
----
-
-## Technical Skills
-
-### Languages
-
-![JavaScript](https://img.shields.io/badge/JavaScript-334155?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-334155?style=flat-square&logo=typescript&logoColor=61A9FF)
-![Python](https://img.shields.io/badge/Python-334155?style=flat-square&logo=python&logoColor=FFD43B)
-![C++](https://img.shields.io/badge/C%2B%2B-334155?style=flat-square&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-334155?style=flat-square&logo=postgresql&logoColor=white)
-
-### Frontend Development
+- Interactive 3D warehouse digital twin
+- Real-time updates over WebSockets
+- Simulated AMR mission control
+- Grounded RAG for operational knowledge
+- Domain and backend integration tests
 
 ![React](https://img.shields.io/badge/React-334155?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-334155?style=flat-square&logo=nextdotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-334155?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-334155?style=flat-square&logo=css&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-334155?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
-![Vite](https://img.shields.io/badge/Vite-334155?style=flat-square&logo=vite&logoColor=BD93FF)
-
-### Backend Development
-
-![Node.js](https://img.shields.io/badge/Node.js-334155?style=flat-square&logo=nodedotjs&logoColor=83CD29)
-![Express](https://img.shields.io/badge/Express.js-334155?style=flat-square&logo=express&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-334155?style=flat-square&logo=typescript&logoColor=61A9FF)
+![Three.js](https://img.shields.io/badge/Three.js-334155?style=flat-square&logo=threedotjs&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-334155?style=flat-square&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-334155?style=flat-square&logo=fastapi&logoColor=00D1B2)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-334155?style=flat-square&logo=socketdotio&logoColor=white)
-
-### Databases & Infrastructure
-
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-334155?style=flat-square&logo=postgresql&logoColor=81A9E0)
-![Supabase](https://img.shields.io/badge/Supabase-334155?style=flat-square&logo=supabase&logoColor=3ECF8E)
-![SQLite](https://img.shields.io/badge/SQLite-334155?style=flat-square&logo=sqlite&logoColor=white)
+
+[**View Repository →**](https://github.com/Azizbek0770/WareTracePrototype)
+
+</td>
+<td width="50%" valign="top">
+
+### FinRAG
+**Financial Document Intelligence**
+
+A multilingual RAG platform built for the **NBU RAG Challenge at UzHack 2026**, answering financial questions with source-backed results.
+
+- Financial document ingestion and parsing
+- Hybrid semantic + keyword retrieval
+- PDF, Excel, and JSON processing
+- Source-backed question answering
+- Uzbek and Russian language support
+
+![Python](https://img.shields.io/badge/Python-334155?style=flat-square&logo=python&logoColor=FFD43B)
+![FastAPI](https://img.shields.io/badge/FastAPI-334155?style=flat-square&logo=fastapi&logoColor=00D1B2)
+![React](https://img.shields.io/badge/React-334155?style=flat-square&logo=react&logoColor=61DAFB)
+![FAISS](https://img.shields.io/badge/FAISS-334155?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-334155?style=flat-square&logo=langchain&logoColor=white)
+
+[**View Repository →**](https://github.com/Azizbek0770/UzHack-Hackaton)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Ikrom Restaurant
+**Food Ordering & Delivery Platform**
+
+A multi-role restaurant ecosystem that connects Telegram Mini Apps, delivery operations, payments, and admin tooling.
+
+- Customer and delivery partner apps
+- Role-based authentication and authorization
+- Admin dashboard and order management
+- Real-time order updates
+- Payment gateway integration and dev simulation
+
+![React](https://img.shields.io/badge/React-334155?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-334155?style=flat-square&logo=nodedotjs&logoColor=83CD29)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-334155?style=flat-square&logo=socketdotio&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-334155?style=flat-square&logo=postgresql&logoColor=81A9E0)
 ![Docker](https://img.shields.io/badge/Docker-334155?style=flat-square&logo=docker&logoColor=2496ED)
-![Nginx](https://img.shields.io/badge/Nginx-334155?style=flat-square&logo=nginx&logoColor=00C853)
-![Git](https://img.shields.io/badge/Git-334155?style=flat-square&logo=git&logoColor=F05032)
-![Linux](https://img.shields.io/badge/Linux-334155?style=flat-square&logo=linux&logoColor=FCC624)
 
-### Applied AI & Automation
+[**View Repository →**](https://github.com/Azizbek0770/Ikrom-Restaurant)
 
-![RAG](https://img.shields.io/badge/Retrieval_Augmented_Generation-334155?style=flat-square)
+</td>
+<td width="50%" valign="top">
+
+### ProfessionalCRM
+**Client Relationship Management**
+
+A lightweight business management app for freelancers, consultants, and independent professionals.
+
+- Contact and client management
+- Visual sales pipeline
+- Follow-up scheduling
+- Analytics dashboard
+- Responsive interface
+
+![React](https://img.shields.io/badge/React-334155?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-334155?style=flat-square&logo=typescript&logoColor=61A9FF)
+![Express](https://img.shields.io/badge/Express.js-334155?style=flat-square&logo=express&logoColor=white)
+
+[**View Repository →**](https://github.com/Azizbek0770/ProfessionalCRM)
+
+</td>
+</tr>
+</table>
+
+### How the AI projects work
+
+<details>
+<summary><b>FinRAG — retrieval pipeline</b></summary>
+
+```mermaid
+flowchart LR
+    A[PDF / Excel / JSON] --> B[Parse & Chunk]
+    B --> C[(FAISS Vector Index)]
+    B --> D[(Keyword Index)]
+    Q[User Question<br/>UZ / RU] --> E{Hybrid Retrieval}
+    C --> E
+    D --> E
+    E --> F[LLM via LangChain]
+    F --> G[Answer + Sources]
+```
+
+</details>
+
+<details>
+<summary><b>WARETRACE — system overview</b></summary>
+
+```mermaid
+flowchart LR
+    UI[React + TypeScript<br/>Three.js Digital Twin] <-->|WebSockets| API[Django Backend]
+    API <--> DB[(PostgreSQL)]
+    API --> SIM[Simulated AMR<br/>Mission Control]
+    API --> RAG[Grounded RAG<br/>Operational Knowledge]
+```
+
+</details>
+
+---
+
+## Tech Stack
+
+<table>
+<tr>
+<td><b>Languages</b></td>
+<td>
+  <img src="https://skillicons.dev/icons?i=js,ts,py,cpp,postgres&perline=10" alt="Languages" />
+</td>
+</tr>
+<tr>
+<td><b>Frontend</b></td>
+<td>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite,threejs&perline=10" alt="Frontend" />
+</td>
+</tr>
+<tr>
+<td><b>Backend</b></td>
+<td>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi&perline=10" alt="Backend" />
+</td>
+</tr>
+<tr>
+<td><b>Data & Infra</b></td>
+<td>
+  <img src="https://skillicons.dev/icons?i=postgres,supabase,sqlite,docker,nginx,git,linux&perline=10" alt="Databases and infrastructure" />
+</td>
+</tr>
+<tr>
+<td><b>Applied AI</b></td>
+<td>
+
+![RAG](https://img.shields.io/badge/RAG-334155?style=flat-square)
+![LLM Integration](https://img.shields.io/badge/LLM_Integration-334155?style=flat-square)
 ![LangChain](https://img.shields.io/badge/LangChain-334155?style=flat-square&logo=langchain&logoColor=white)
 ![FAISS](https://img.shields.io/badge/FAISS-334155?style=flat-square)
-![OpenAI](https://img.shields.io/badge/LLM_Integration-334155?style=flat-square)
 ![Pandas](https://img.shields.io/badge/Pandas-334155?style=flat-square&logo=pandas&logoColor=white)
-![Automation](https://img.shields.io/badge/Workflow_Automation-334155?style=flat-square)
+![Workflow Automation](https://img.shields.io/badge/Workflow_Automation-334155?style=flat-square)
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## Engineering Focus
 
-| Domain | Areas of Interest |
+| Domain | What I care about |
 | :--- | :--- |
-| Software Engineering | Modular architecture, maintainability, testing |
-| Backend Systems | REST APIs, authentication, business logic |
-| Artificial Intelligence | RAG, LLM integration, document intelligence |
-| Database Engineering | Relational modeling, data integrity, SQL |
-| Cybersecurity | Secure application development, access control |
-| Business Automation | Workflow optimization, system integration |
+| **Software Engineering** | Modular architecture, maintainability, testing |
+| **Backend Systems** | REST APIs, authentication, business logic |
+| **Artificial Intelligence** | RAG, LLM integration, document intelligence |
+| **Database Engineering** | Relational modeling, data integrity, SQL |
+| **Cybersecurity** | Secure application development, access control |
+| **Business Automation** | Workflow optimization, system integration |
+
+---
+
+## How I Work
+
+1. **Understand the problem first**, then choose the technology.
+2. **Design around clear requirements** and well-defined responsibilities.
+3. **Prefer readable, modular code** that others can extend.
+4. **Verify AI-assisted code** through testing and technical review.
+5. **Build in security, reliability, and data integrity** from the start.
+6. **Document decisions** so the system stays understandable over time.
 
 ---
 
 ## Education
 
 **Transport and Telecommunication Institute (TSI)**
+*Bachelor of Science in Computer Science* · Riga, Latvia · *In progress*
 
-Bachelor of Science in Computer Science  
-Riga, Latvia · Currently studying
-
-Academic focus:
+<details>
+<summary><b>Academic focus</b></summary>
 
 - Algorithms and data structures
 - Object-oriented programming
@@ -186,42 +253,27 @@ Academic focus:
 - Mathematics for computer science
 - AI-assisted software engineering
 
+</details>
+
 ---
 
 ## Hackathons & Practical Experience
 
-### UzHack 2026 — NBU RAG Challenge
-
-Participated in the development of a multilingual financial document intelligence platform using retrieval-augmented generation, semantic search, and structured data extraction.
-
-[View Hackathon Project](https://github.com/Azizbek0770/UzHack-Hackaton)
-
-### Industrial Warehouse Intelligence
-
-Development of WARETRACE, an industrial technology prototype exploring digital twins, warehouse operations, real-time systems, and AI-assisted decision support.
-
-[View WARETRACE](https://github.com/Azizbek0770/WareTracePrototype)
+| Event / Project | Role & Focus | Link |
+| :--- | :--- | :--- |
+| **UzHack 2026 — NBU RAG Challenge** | Built a multilingual financial document intelligence platform using RAG, semantic search, and structured data extraction | [FinRAG](https://github.com/Azizbek0770/UzHack-Hackaton) |
+| **WARETRACE** | Industrial tech prototype exploring digital twins, warehouse operations, real-time systems, and AI-assisted decision support | [WARETRACE](https://github.com/Azizbek0770/WareTracePrototype) |
 
 ---
 
-## How I Approach Engineering
+## Currently Leveling Up
 
-- Understand the problem before selecting technologies.
-- Design software around clear requirements and responsibilities.
-- Prefer readable, modular, and maintainable implementations.
-- Validate AI-generated code through testing and technical review.
-- Consider security, reliability, and data integrity throughout development.
-- Document decisions so that other developers can understand and extend the system.
-
----
-
-## Currently Developing
-
-- Advanced JavaScript and TypeScript proficiency.
-- Backend architecture and API design.
-- Applied AI and intelligent automation systems.
-- Automated testing and software reliability.
-- Computer science and mathematical foundations.
+- [x] Full-stack product development
+- [x] RAG pipelines and LLM integration
+- [ ] Advanced JavaScript and TypeScript
+- [ ] Backend architecture and API design
+- [ ] Automated testing and software reliability
+- [ ] Computer science and mathematical foundations
 
 ---
 
@@ -229,11 +281,12 @@ Development of WARETRACE, an industrial technology prototype exploring digital t
 
 <div align="center">
 
-  <img
-    width="95%"
-    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Azizbek0770&theme=github-compact&hide_border=true&area=true"
-    alt="GitHub contribution activity"
-  />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Azizbek0770&show_icons=true&hide_border=true&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=94A3B8" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Azizbek0770&layout=compact&hide_border=true&theme=transparent&title_color=38BDF8&text_color=94A3B8" alt="Top languages" />
+
+<br/>
+
+<img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Azizbek0770&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity" />
 
 </div>
 
@@ -241,15 +294,11 @@ Development of WARETRACE, an industrial technology prototype exploring digital t
 
 ## Let's Connect
 
-I am open to opportunities in:
+I'm open to **junior software engineering roles and internships** in:
 
-- Junior Software Engineering
-- Full-Stack Development
-- Backend Development
-- Applied AI Engineering
-- Software Engineering Internships
+`Full-Stack Development` · `Backend Development` · `Applied AI Engineering`
 
-**Based in Riga, Latvia.**
+If you're building something interesting, or need a developer who cares about clean architecture and real-world impact, I'd love to talk.
 
 <div align="center">
 
@@ -271,6 +320,8 @@ I am open to opportunities in:
 
 <br/><br/>
 
-**Engineering with purpose. Learning continuously. Building for impact.**
+*Engineering with purpose. Learning continuously. Building for impact.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:334155,100:0F172A&height=100&section=footer" alt="" width="100%" />
 
 </div>
