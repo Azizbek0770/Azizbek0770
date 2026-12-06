@@ -1,8 +1,21 @@
 <!-- ═══════════════ HEADER ═══════════════ -->
-<div align="center"> <p align="center"> <img src="./assets/banner.svg" width="100%" alt="Azizbek Baxtiyorov — Full-Stack Developer | Applied AI & Automation" /> </p> <p align="center"> <a href="https://github.com/Azizbek0770"> <img src="https://github.com/Azizbek0770.png?size=200" width="130" alt="Azizbek Baxtiyorov" /> </a> </p> <p align="center"> <a href="https://github.com/Azizbek0770"> <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1400&color=38BDF8&center=true&vCenter=true&width=720&height=40&lines=Building+intelligent+software+for+real+business+problems;RAG+%26+LLM+applications+with+grounded+answers;Full-stack+systems+with+real-time+features;BSc+Computer+Science+%40+TSI%2C+Riga" alt="Typing animation" /> </a> </p> <br/>
-![Location](https://img.shields.io/badge/Riga%2C_Latvia-334155?style=for-the-badge&logo=googlemaps&logoColor=white)
-![Education](https://img.shields.io/badge/BSc_Computer_Science-334155?style=for-the-badge&logo=academia&logoColor=white)
-![Availability](https://img.shields.io/badge/Open_to_Work-15803D?style=for-the-badge)
+<div align="center">
+
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="Azizbek Baxtiyorov — Full-Stack Developer | Applied AI & Automation" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/Azizbek0770">
+    <img src="https://github.com/Azizbek0770.png?size=200" width="130" alt="Azizbek Baxtiyorov" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Azizbek0770">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1400&color=38BDF8&center=true&vCenter=true&width=720&height=40&lines=Building+intelligent+software+for+real+business+problems;RAG+%26+LLM+applications+with+grounded+answers;Full-stack+systems+with+real-time+features;BSc+Computer+Science+%40+TSI%2C+Riga" alt="Typing animation" />
+  </a>
+</p>
 
 <br/>
 
@@ -19,11 +32,11 @@ I'm a Computer Science student at the **Transport and Telecommunication Institut
 I like turning messy, real-world requirements into software that is **clear, maintainable, and useful**. My work sits where software engineering, applied AI, and practical business needs meet.
 
 ```yaml
-focus:       Full-stack development · Applied AI · Automation
-exploring:   Retrieval-Augmented Generation (RAG), LLM integration
-working_with: REST APIs, relational databases, real-time systems
+focus:         Full-stack development · Applied AI · Automation
+exploring:     Retrieval-Augmented Generation (RAG), LLM integration
+working_with:  REST APIs, relational databases, real-time systems
 strengthening: Algorithms, computer architecture, software design
-looking_for: Junior developer roles · Internships · Collaborative projects
+looking_for:   Junior developer roles · Internships · Collaborative projects
 ```
 
 ---
@@ -255,12 +268,15 @@ flowchart LR
 
 ## Currently Leveling Up
 
+**Solid foundation**
 - [x] Full-stack product development
 - [x] RAG pipelines and LLM integration
 - [x] Backend architecture and API design
-- **ongoing** Advanced JS & TS and Python(Django and FastAPI)
-- **ongoing** Automated testing and software reliability
-- **ongoing** Computer science and mathematical foundations
+
+**In progress**
+- [ ] Advanced JavaScript, TypeScript, and Python (Django, FastAPI)
+- [ ] Automated testing and software reliability
+- [ ] Computer science and mathematical foundations
 
 ---
 
@@ -281,7 +297,7 @@ flowchart LR
 
 ## Let's Connect
 
-I'm open to **junior software developer or relative roles and internships** in:
+I'm open to **junior software developer roles (or related positions) and internships** in:
 
 `Full-Stack Development` · `Backend Development` · `Applied AI Engineering`
 
@@ -309,6 +325,6 @@ If you're building something interesting, or need a developer who cares about cl
 
 *Engineering with purpose. Learning continuously. Building for impact.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:334155,100:0F172A&height=100&section=footer" alt="" width="100%" />
+<img src="./assets/footer.svg" width="100%" alt="" />
 
 </div>
