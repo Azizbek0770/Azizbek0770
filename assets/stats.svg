@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="215" viewBox="0 0 495 215" role="img" aria-label="GitHub stats for Azizbek0770">
+<title>GitHub stats for Azizbek0770</title>
+
+<style>
+  .title  { font: 600 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #0369A1; }
+  .label  { font: 400 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #475569; }
+  .value  { font: 600 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #0F172A; }
+  .card   { fill: none; stroke: #CBD5E1; }
+  @media (prefers-color-scheme: dark) {
+    .title { fill: #38BDF8; }
+    .label { fill: #94A3B8; }
+    .value { fill: #F1F5F9; }
+    .card  { stroke: #334155; }
+  }
+</style>
+
+<rect class="card" x="0.5" y="0.5" width="494" height="214" rx="8"/>
+<text class="title" x="25" y="36">GitHub Stats</text>
+<circle cx="30" cy="69" r="4" fill="#38BDF8"/>
+<text class="label" x="44" y="74">Repositories</text>
+<text class="value" x="470" y="74" text-anchor="end">21</text>
+<circle cx="30" cy="93" r="4" fill="#38BDF8"/>
+<text class="label" x="44" y="98">Stars earned</text>
+<text class="value" x="470" y="98" text-anchor="end">24</text>
+<circle cx="30" cy="117" r="4" fill="#38BDF8"/>
+<text class="label" x="44" y="122">Followers</text>
+<text class="value" x="470" y="122" text-anchor="end">9</text>
+<circle cx="30" cy="141" r="4" fill="#38BDF8"/>
+<text class="label" x="44" y="146">Commits (past year)</text>
+<text class="value" x="470" y="146" text-anchor="end">128</text>
+<circle cx="30" cy="165" r="4" fill="#38BDF8"/>
+<text class="label" x="44" y="170">Pull requests (past year)</text>
+<text class="value" x="470" y="170" text-anchor="end">3</text>
+<circle cx="30" cy="189" r="4" fill="#38BDF8"/>
+<text class="label" x="44" y="194">Issues (past year)</text>
+<text class="value" x="470" y="194" text-anchor="end">0</text>
+</svg>

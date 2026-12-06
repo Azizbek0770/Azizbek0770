@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="215" viewBox="0 0 495 215" role="img" aria-label="Top languages for Azizbek0770">
+<title>Top languages for Azizbek0770</title>
+
+<style>
+  .title  { font: 600 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #0369A1; }
+  .label  { font: 400 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #475569; }
+  .value  { font: 600 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #0F172A; }
+  .card   { fill: none; stroke: #CBD5E1; }
+  @media (prefers-color-scheme: dark) {
+    .title { fill: #38BDF8; }
+    .label { fill: #94A3B8; }
+    .value { fill: #F1F5F9; }
+    .card  { stroke: #334155; }
+  }
+</style>
+
+<defs><clipPath id="bar"><rect x="25" y="58" width="445" height="12" rx="6"/></clipPath></defs>
+<rect class="card" x="0.5" y="0.5" width="494" height="214" rx="8"/>
+<text class="title" x="25" y="36">Top Languages</text>
+<g clip-path="url(#bar)">
+<rect x="25" y="58" width="445" height="12" fill="#94A3B8" fill-opacity="0.3"/>
+<rect x="25.00" y="58" width="197.96" height="12" fill="#3178c6"/>
+<rect x="222.96" y="58" width="142.54" height="12" fill="#3572A5"/>
+<rect x="365.50" y="58" width="88.63" height="12" fill="#f1e05a"/>
+<rect x="454.12" y="58" width="7.49" height="12" fill="#663399"/>
+<rect x="461.61" y="58" width="6.58" height="12" fill="#336790"/>
+<rect x="468.20" y="58" width="1.22" height="12" fill="#e34c26"/>
+<rect x="469.41" y="58" width="0.31" height="12" fill="#384d54"/>
+<rect x="469.73" y="58" width="0.23" height="12" fill="#89e051"/>
+</g>
+<circle cx="30" cy="107" r="5" fill="#3178c6"/>
+<text class="label" x="43" y="112">TypeScript</text>
+<text class="value" x="230" y="112" text-anchor="end">44.5%</text>
+<circle cx="30" cy="131" r="5" fill="#3572A5"/>
+<text class="label" x="43" y="136">Python</text>
+<text class="value" x="230" y="136" text-anchor="end">32.0%</text>
+<circle cx="30" cy="155" r="5" fill="#f1e05a"/>
+<text class="label" x="43" y="160">JavaScript</text>
+<text class="value" x="230" y="160" text-anchor="end">19.9%</text>
+<circle cx="30" cy="179" r="5" fill="#663399"/>
+<text class="label" x="43" y="184">CSS</text>
+<text class="value" x="230" y="184" text-anchor="end">1.7%</text>
+<circle cx="260" cy="107" r="5" fill="#336790"/>
+<text class="label" x="273" y="112">PLpgSQL</text>
+<text class="value" x="460" y="112" text-anchor="end">1.5%</text>
+<circle cx="260" cy="131" r="5" fill="#e34c26"/>
+<text class="label" x="273" y="136">HTML</text>
+<text class="value" x="460" y="136" text-anchor="end">0.3%</text>
+<circle cx="260" cy="155" r="5" fill="#384d54"/>
+<text class="label" x="273" y="160">Dockerfile</text>
+<text class="value" x="460" y="160" text-anchor="end">0.1%</text>
+<circle cx="260" cy="179" r="5" fill="#89e051"/>
+<text class="label" x="273" y="184">Shell</text>
+<text class="value" x="460" y="184" text-anchor="end">0.1%</text>
+</svg>
