@@ -289,11 +289,7 @@ flowchart LR
 
 <br/><br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/snake.svg" />
-  <img alt="Contribution graph snake" src="./assets/snake.svg" width="95%" />
-</picture>
+<img src="./assets/terminal.svg" width="100%" alt="Terminal card: who I am, focus, projects and availability" />
 
 </div>
 
