@@ -284,12 +284,16 @@ flowchart LR
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Azizbek0770&show_icons=true&hide_border=true&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=94A3B8" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Azizbek0770&layout=compact&hide_border=true&theme=transparent&title_color=38BDF8&text_color=94A3B8" alt="Top languages" />
+<img src="./assets/stats.svg" height="215" alt="GitHub stats" />
+<img src="./assets/languages.svg" height="215" alt="Top languages" />
 
-<br/>
+<br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Azizbek0770&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Azizbek0770/Azizbek0770/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Azizbek0770/Azizbek0770/output/github-snake.svg" />
+  <img alt="Contribution graph snake" src="https://raw.githubusercontent.com/Azizbek0770/Azizbek0770/output/github-snake.svg" width="95%" />
+</picture>
 
 </div>
 
