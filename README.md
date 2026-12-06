@@ -262,7 +262,7 @@ flowchart LR
 | Event / Project | Role & Focus | Link |
 | :--- | :--- | :--- |
 | **UzHack 2026 — NBU RAG Challenge** | Built a multilingual financial document intelligence platform using RAG, semantic search, and structured data extraction | [FinRAG](https://github.com/Azizbek0770/UzHack-Hackaton) |
-| **WARETRACE** | Industrial tech prototype exploring digital twins, warehouse operations, real-time systems, and AI-assisted decision support | [WARETRACE](https://github.com/Azizbek0770/WareTracePrototype) |
+| **RobotHack 2026 — WARETRACE** | Industrial tech prototype exploring digital twins, warehouse operations, real-time systems, and AI-assisted decision support | [WARETRACE](https://github.com/Azizbek0770/WareTracePrototype) |
 
 ---
 
@@ -270,10 +270,10 @@ flowchart LR
 
 - [x] Full-stack product development
 - [x] RAG pipelines and LLM integration
-- [ ] Advanced JavaScript and TypeScript
-- [ ] Backend architecture and API design
-- [ ] Automated testing and software reliability
-- [ ] Computer science and mathematical foundations
+- [x] Backend architecture and API design
+- **ongoing** Advanced JS & TS and Python(Django and FastAPI)
+- **ongoing** Automated testing and software reliability
+- **ongoing** Computer science and mathematical foundations
 
 ---
 
@@ -294,7 +294,7 @@ flowchart LR
 
 ## Let's Connect
 
-I'm open to **junior software engineering roles and internships** in:
+I'm open to **junior software developer or relative roles and internships** in:
 
 `Full-Stack Development` · `Backend Development` · `Applied AI Engineering`
 
