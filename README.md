@@ -1,18 +1,5 @@
 <!-- ═══════════════ HEADER ═══════════════ -->
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:334155&height=200&section=header&text=Azizbek%20Baxtiyorov&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Applied%20AI%20%26%20Automation&descAlignY=60&descSize=16" alt="Azizbek Baxtiyorov banner" width="100%" />
-
-<a href="https://github.com/Azizbek0770">
-  <img src="https://github.com/Azizbek0770.png?size=200" width="130" alt="Azizbek Baxtiyorov" style="border-radius:50%;" />
-</a>
-
-<a href="https://github.com/Azizbek0770">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1400&color=38BDF8&center=true&vCenter=true&width=720&height=40&lines=Building+intelligent+software+for+real+business+problems;RAG+%26+LLM+applications+with+grounded+answers;Full-stack+systems+with+real-time+features;BSc+Computer+Science+%40+TSI%2C+Riga" alt="Typing animation" />
-</a>
-
-<br/>
-
+<div align="center"> <p align="center"> <img src="./assets/banner.svg" width="100%" alt="Azizbek Baxtiyorov — Full-Stack Developer | Applied AI & Automation" /> </p> <p align="center"> <a href="https://github.com/Azizbek0770"> <img src="https://github.com/Azizbek0770.png?size=200" width="130" alt="Azizbek Baxtiyorov" /> </a> </p> <p align="center"> <a href="https://github.com/Azizbek0770"> <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1400&color=38BDF8&center=true&vCenter=true&width=720&height=40&lines=Building+intelligent+software+for+real+business+problems;RAG+%26+LLM+applications+with+grounded+answers;Full-stack+systems+with+real-time+features;BSc+Computer+Science+%40+TSI%2C+Riga" alt="Typing animation" /> </a> </p> <br/>
 ![Location](https://img.shields.io/badge/Riga%2C_Latvia-334155?style=for-the-badge&logo=googlemaps&logoColor=white)
 ![Education](https://img.shields.io/badge/BSc_Computer_Science-334155?style=for-the-badge&logo=academia&logoColor=white)
 ![Availability](https://img.shields.io/badge/Open_to_Work-15803D?style=for-the-badge)
