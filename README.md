@@ -84,7 +84,7 @@ A multilingual RAG platform built for the **NBU RAG Challenge at UzHack 2026**, 
 ![FastAPI](https://img.shields.io/badge/FastAPI-334155?style=flat-square&logo=fastapi&logoColor=00D1B2)
 ![React](https://img.shields.io/badge/React-334155?style=flat-square&logo=react&logoColor=61DAFB)
 ![FAISS](https://img.shields.io/badge/FAISS-334155?style=flat-square)
-![Pandas](https://img.shields.io/badge/Pandas-334155?style=flat-square&logo=pandas&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-334155?style=flat-square&logo=langchain&logoColor=white)
 
 [**View Repository →**](https://github.com/Azizbek0770/UzHack-Hackaton)
 
@@ -145,11 +145,11 @@ A lightweight business management app for freelancers, consultants, and independ
 flowchart LR
     A[PDF / Excel / JSON] --> B[Parse & Chunk]
     B --> C[(FAISS Vector Index)]
-    B --> D[(BM25 Keyword Index)]
-    Q[User Question<br/>UZ / RU / EN] --> E{Hybrid Retrieval}
+    B --> D[(Keyword Index)]
+    Q[User Question<br/>UZ / RU] --> E{Hybrid Retrieval}
     C --> E
     D --> E
-    E --> F[Table QA / LLM<br/>OpenAI / Anthropic / Ollama]
+    E --> F[LLM via LangChain]
     F --> G[Answer + Sources]
 ```
 
@@ -290,9 +290,9 @@ flowchart LR
 <br/><br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Azizbek0770/Azizbek0770/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Azizbek0770/Azizbek0770/output/github-snake.svg" />
-  <img alt="Contribution graph snake" src="https://raw.githubusercontent.com/Azizbek0770/Azizbek0770/output/github-snake.svg" width="95%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/snake.svg" />
+  <img alt="Contribution graph snake" src="./assets/snake.svg" width="95%" />
 </picture>
 
 </div>
