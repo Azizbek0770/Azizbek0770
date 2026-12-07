@@ -18,7 +18,7 @@
 <text class="title" x="25" y="36">GitHub Stats</text>
 <circle cx="30" cy="69" r="4" fill="#38BDF8"/>
 <text class="label" x="44" y="74">Repositories</text>
-<text class="value" x="470" y="74" text-anchor="end">21</text>
+<text class="value" x="470" y="74" text-anchor="end">20</text>
 <circle cx="30" cy="93" r="4" fill="#38BDF8"/>
 <text class="label" x="44" y="98">Stars earned</text>
 <text class="value" x="470" y="98" text-anchor="end">24</text>
@@ -27,10 +27,10 @@
 <text class="value" x="470" y="122" text-anchor="end">9</text>
 <circle cx="30" cy="141" r="4" fill="#38BDF8"/>
 <text class="label" x="44" y="146">Commits (past year)</text>
-<text class="value" x="470" y="146" text-anchor="end">128</text>
+<text class="value" x="470" y="146" text-anchor="end">86</text>
 <circle cx="30" cy="165" r="4" fill="#38BDF8"/>
 <text class="label" x="44" y="170">Pull requests (past year)</text>
-<text class="value" x="470" y="170" text-anchor="end">3</text>
+<text class="value" x="470" y="170" text-anchor="end">2</text>
 <circle cx="30" cy="189" r="4" fill="#38BDF8"/>
 <text class="label" x="44" y="194">Issues (past year)</text>
 <text class="value" x="470" y="194" text-anchor="end">0</text>
