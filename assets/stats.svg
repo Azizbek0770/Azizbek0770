@@ -27,7 +27,7 @@
 <text class="value" x="470" y="122" text-anchor="end">9</text>
 <circle cx="30" cy="141" r="4" fill="#38BDF8"/>
 <text class="label" x="44" y="146">Commits (past year)</text>
-<text class="value" x="470" y="146" text-anchor="end">86</text>
+<text class="value" x="470" y="146" text-anchor="end">77</text>
 <circle cx="30" cy="165" r="4" fill="#38BDF8"/>
 <text class="label" x="44" y="170">Pull requests (past year)</text>
 <text class="value" x="470" y="170" text-anchor="end">2</text>
